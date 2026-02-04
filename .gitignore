@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Личные данные
+config.json
+.env
+api_keys.txt
+
+# Результаты работы программы
+Steam_Library_Data/
